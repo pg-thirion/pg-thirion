@@ -5264,7 +5264,7 @@
     }
   ],
   "globalStyles": {
-    "backgroundColor": "#060606",
+    "backgroundColor": "github-auto",
     "textColor": "#e5e5e5",
     "accentColor": "#c5ff4a",
     "borderColor": "#252525",
@@ -5272,12 +5272,13 @@
     "borderRadius": 0,
     "padding": 24,
     "themeMode": "dark",
-    "templateStyle": "native"
+    "templateStyle": "native",
+    "transparentBackground": true
   },
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797340897257_jesa3",
-    "updatedAt": "2026-12-15T13:21:40.841Z"
+    "revision": "rev_1797340913770_6i6ie",
+    "updatedAt": "2026-12-15T13:21:56.879Z"
   }
 }
