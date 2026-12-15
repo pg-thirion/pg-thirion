@@ -25,7 +25,8 @@
         "animationType": "fade-in",
         "animationPreviewKey": 1,
         "accentColor": "#bd93f9",
-        "hideBorder": false
+        "hideBorder": false,
+        "backgroundColor": "transparent"
       },
       "locked": false,
       "visible": true,
@@ -53,7 +54,8 @@
         "card1Text": "Always Learning",
         "card1Icon": "cpu",
         "staticMode": false,
-        "accentColor": "#bd93f9"
+        "accentColor": "#bd93f9",
+        "backgroundColor": "transparent"
       },
       "locked": false,
       "visible": true,
@@ -79,7 +81,8 @@
         "renderMode": "multi",
         "animationType": "fade-in",
         "animationPreviewKey": 1,
-        "accentColor": "#bd93f9"
+        "accentColor": "#bd93f9",
+        "backgroundColor": "transparent"
       },
       "locked": false,
       "visible": true,
@@ -100,7 +103,7 @@
   "templateId": "minimal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797340031366_h06yh",
-    "updatedAt": "2026-12-15T13:07:14.826Z"
+    "revision": "rev_1797340172613_329fe",
+    "updatedAt": "2026-12-15T13:09:35.426Z"
   }
 }
