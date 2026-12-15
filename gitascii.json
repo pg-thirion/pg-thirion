@@ -11545,53 +11545,6 @@
       "visible": true,
       "zIndex": 3,
       "instanceId": "widget_1797340231589_2"
-    },
-    {
-      "widgetId": "languages",
-      "name": "Languages Widget",
-      "position": {
-        "x": 0,
-        "y": 402
-      },
-      "size": {
-        "width": 536,
-        "height": 160
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 4,
-      "instanceId": "widget_1797340231589_3"
-    },
-    {
-      "widgetId": "tech-stack",
-      "name": "Tech-stack Widget",
-      "position": {
-        "x": 544,
-        "y": 402
-      },
-      "size": {
-        "width": 240,
-        "height": 160
-      },
-      "config": {
-        "selectedTechs": [
-          "js",
-          "ts",
-          "html",
-          "css",
-          "py",
-          "rust",
-          "go",
-          "cpp"
-        ],
-        "theme": "dark",
-        "perLine": 4
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 6,
-      "instanceId": "widget_1797340231589_5"
     }
   ],
   "globalStyles": {
@@ -11608,7 +11561,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797340307363_6ryrc",
-    "updatedAt": "2026-12-15T13:11:50.380Z"
+    "revision": "rev_1797340324115_t1w32",
+    "updatedAt": "2026-12-15T13:12:07.193Z"
   }
 }
