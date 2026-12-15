@@ -1,4 +1,5 @@
 {
+  "username": "pg-thirion",
   "widgets": [
     {
       "instanceId": "widget_5c389958-706d-4c2b-b68f-b707cba9ad45",
@@ -22,7 +23,9 @@
           "Web"
         ],
         "animationType": "fade-in",
-        "animationPreviewKey": 1
+        "animationPreviewKey": 1,
+        "accentColor": "#bd93f9",
+        "hideBorder": false
       },
       "locked": false,
       "visible": true,
@@ -45,7 +48,12 @@
         "terminalText": "> open to new ideas",
         "card2Text": "quality matters",
         "animationType": "fade-in",
-        "animationPreviewKey": 1
+        "animationPreviewKey": 1,
+        "card1GifUrl": "https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXgwbzk2OTVwZnZrcTZreDFsYTlmc3RwcmFyMTI5Z2kzaGxpYXlybSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/7b8jdNUoFBdcoILjjv/giphy.gif",
+        "card1Text": "Always Learning",
+        "card1Icon": "cpu",
+        "staticMode": false,
+        "accentColor": "#bd93f9"
       },
       "locked": false,
       "visible": true,
@@ -70,7 +78,8 @@
         ],
         "renderMode": "multi",
         "animationType": "fade-in",
-        "animationPreviewKey": 1
+        "animationPreviewKey": 1,
+        "accentColor": "#bd93f9"
       },
       "locked": false,
       "visible": true,
@@ -88,5 +97,10 @@
     "themeMode": "dark",
     "templateStyle": "native"
   },
-  "templateId": "minimal"
+  "templateId": "minimal",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1797340031366_h06yh",
+    "updatedAt": "2026-12-15T13:07:14.826Z"
+  }
 }
