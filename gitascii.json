@@ -1,0 +1,92 @@
+{
+  "widgets": [
+    {
+      "instanceId": "widget_5c389958-706d-4c2b-b68f-b707cba9ad45",
+      "widgetId": "codeweb-hero-orbit",
+      "name": "Codeweb-hero-orbit Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 360
+      },
+      "config": {
+        "title": "Pieter Gabriel Thirion",
+        "subtitle": "Aspiring Forward Deployed Engineer",
+        "tags": [
+          "Cybersecurity",
+          "DevOps",
+          "Cloud Ops",
+          "Web"
+        ],
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 16
+    },
+    {
+      "instanceId": "widget_4a620d60-397f-4352-9392-1d4316e07eb2",
+      "widgetId": "codeweb-showcase-cards",
+      "name": "Codeweb-showcase-cards Widget",
+      "position": {
+        "x": 0,
+        "y": 368
+      },
+      "size": {
+        "width": 800,
+        "height": 220
+      },
+      "config": {
+        "titleLine2": "that just work.",
+        "terminalText": "> open to new ideas",
+        "card2Text": "quality matters",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 14
+    },
+    {
+      "instanceId": "widget_52dbc12d-c0b4-4649-970c-c0226a28d30a",
+      "widgetId": "codeweb-social-badge",
+      "name": "Codeweb-social-badge Widget",
+      "position": {
+        "x": 0,
+        "y": 604
+      },
+      "size": {
+        "width": 800,
+        "height": 44
+      },
+      "config": {
+        "platforms": [
+          "repositories",
+          "linkedin"
+        ],
+        "renderMode": "multi",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 15
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#060606",
+    "textColor": "#e5e5e5",
+    "accentColor": "#c5ff4a",
+    "borderColor": "#252525",
+    "fontFamily": "'JetBrains Mono', monospace",
+    "borderRadius": 0,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "native"
+  },
+  "templateId": "minimal"
+}
