@@ -32,6 +32,7 @@
   
 
   
+  
     <g transform="translate(0, 0)" id="widget-widget_f189a2ea-6e30-4ade-b577-cbb358dcc6f9">
 
       
@@ -103,26 +104,26 @@
         <rect class="anim-target" width="4" height="2" fill="#000" style="animation-delay: 0ms; transform-origin: center;" />
       </pattern>
       <radialGradient id="vig-widget_f189a2ea-6e30-4ade-b577-cbb358dcc6f9" cx="50%" cy="50%" r="62%">
-        <stop offset="55%" stop-color="#000" stop-opacity="0"/>
-        <stop offset="100%" stop-color="#000" stop-opacity=".6"/>
+        <stop offset="55%" stop-color="#000" stop-opacity="0" />
+        <stop offset="100%" stop-color="#000" stop-opacity=".6" />
       </radialGradient>
       <radialGradient id="amb1-widget_f189a2ea-6e30-4ade-b577-cbb358dcc6f9" cx="24%" cy="12%" r="46%">
-        <stop offset="0%" stop-color="#55ffff" stop-opacity=".06"/>
-        <stop offset="100%" stop-color="#55ffff" stop-opacity="0"/>
+        <stop offset="0%" stop-color="#55ffff" stop-opacity=".06" />
+        <stop offset="100%" stop-color="#55ffff" stop-opacity="0" />
       </radialGradient>
       <radialGradient id="amb2-widget_f189a2ea-6e30-4ade-b577-cbb358dcc6f9" cx="80%" cy="92%" r="52%">
-        <stop offset="0%" stop-color="#ff3366" stop-opacity=".11"/>
-        <stop offset="100%" stop-color="#ff3366" stop-opacity="0"/>
+        <stop offset="0%" stop-color="#ff3366" stop-opacity=".11" />
+        <stop offset="100%" stop-color="#ff3366" stop-opacity="0" />
       </radialGradient>
       <linearGradient id="nmfade-widget_f189a2ea-6e30-4ade-b577-cbb358dcc6f9" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%" stop-color="#000" stop-opacity="0"/>
-        <stop offset="100%" stop-color="#000" stop-opacity=".9"/>
+        <stop offset="0%" stop-color="#000" stop-opacity="0" />
+        <stop offset="100%" stop-color="#000" stop-opacity=".9" />
       </linearGradient>
       <filter id="glow-widget_f189a2ea-6e30-4ade-b577-cbb358dcc6f9" x="-60%" y="-60%" width="220%" height="220%">
-        <feGaussianBlur stdDeviation="1.6" result="b"/>
+        <feGaussianBlur stdDeviation="1.6" result="b" />
         <feMerge>
-          <feMergeNode in="b"/>
-          <feMergeNode in="SourceGraphic"/>
+          <feMergeNode in="b" />
+          <feMergeNode in="SourceGraphic" />
         </feMerge>
       </filter>
       <filter id="avtint-widget_f189a2ea-6e30-4ade-b577-cbb358dcc6f9">
@@ -131,18 +132,18 @@
           0.33 0.33 0.33 0 0
           0.33 0.33 0.33 0 0
           0    0    0    1 0
-        " result="gray"/>
+        " result="gray" />
         <feComponentTransfer in="gray" result="contrast">
-          <feFuncR type="linear" slope="1.2" intercept="-0.08"/>
-          <feFuncG type="linear" slope="1.2" intercept="-0.08"/>
-          <feFuncB type="linear" slope="1.2" intercept="-0.08"/>
+          <feFuncR type="linear" slope="1.2" intercept="-0.08" />
+          <feFuncG type="linear" slope="1.2" intercept="-0.08" />
+          <feFuncB type="linear" slope="1.2" intercept="-0.08" />
         </feComponentTransfer>
         <feColorMatrix in="contrast" type="matrix" values="
           0.333 0 0 0 0
           0 1.000 0 0 0
           0 0 1.000 0 0
           0 0 0 1 0
-        "/>
+        " />
       </filter>
     </defs>
   
